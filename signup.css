@@ -1,0 +1,126 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f8f5;
+    color: #333;
+}
+
+
+body > p {
+    background-color: #1f5f3f;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+body > p a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+body > p a:hover {
+    color: #ffd700;
+}
+
+
+h1 {
+    text-align: center;
+    color: #2e8b57;
+    margin-top: 35px;
+}
+
+
+form {
+    background-color: white;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"] {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2e8b57;
+}
+
+
+input[type="radio"] {
+    margin: 10px 5px;
+}
+
+
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f5f3f;
+}
+
+
+footer {
+    background-color: #1f5f3f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+    form {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    body > p a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
