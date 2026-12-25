@@ -1,93 +1,197 @@
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
     background-color: #f4f8f5;
     color: #333;
-    text-align: center;
+    line-height: 1.7;
 }
 
-
-img {
-    margin: 20px;
+/* LOGO */
+body > img:first-of-type {
+    display: block;
+    width: 150px;
+    height: auto;
+    margin: 20px auto;
 }
 
-
+/* HEADER / HERO SECTION */
 header {
-    background-color: #1f834f;
-    color: rgb(249, 249, 249);
-    padding: 40px 20px;
+    background: linear-gradient(135deg, #1f5f3f, #2e8b57);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
 }
 
 header h1 {
-    font-size: 40px;
-    margin-bottom: 10px;
+    font-size: 48px;
+    margin: 0 0 12px;
+    letter-spacing: 1px;
 }
 
 header h3 {
-    font-size: 20px;
+    color: #ffd700;
+    font-size: 23px;
+    margin-bottom: 18px;
 }
 
 header p {
-    font-size: 16px;
-    line-height: 1.6;
+    max-width: 720px;
+    margin: auto;
+    font-size: 17px;
+    color: #f0f8f0;
 }
 
-
+/* NAVIGATION */
 nav {
-    background-color: #1f5f32;
-    padding: 18px;
+    background-color: #ffffff;
+    padding: 22px 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
-    color: white;
+    display: inline-block;
+    color: #1f5f3f;
     text-decoration: none;
-    margin: 15px;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: bold;
+    margin: 0 20px;
+    padding: 8px 5px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #ffd700;
+    color: #2e8b57;
+    border-bottom: 2px solid #2e8b57;
 }
 
-
+/* BUTTON SECTION */
 section {
-    padding: 20px;
+    text-align: center;
+    padding: 45px 20px;
 }
 
+/* BUTTONS */
 button {
-    background-color: #2e8b59;
+    background-color: #2e8b57;
     color: white;
-    border: none;
-    padding: 15px 25px;
+    border: 2px solid #2e8b57;
+    padding: 15px 30px;
     margin: 10px;
-    border-radius: 9px;
+    border-radius: 8px;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
+    transition: 0.3s ease;
 }
 
 button:hover {
-    background-color: #1f5f35;
+    background-color: #1f5f3f;
+    border-color: #1f5f3f;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
 }
 
-section img {
-    border-radius:10px;
+/* SECONDARY BUTTON */
+section a:last-child button {
+    background-color: transparent;
+    color: #1f5f3f;
 }
 
-
-footer {
-    background-color: #1f5f35;
+section a:last-child button:hover {
+    background-color: #1f5f3f;
     color: white;
-    padding: 20px;
+}
+
+/* CHARITY IMAGE */
+body > img:nth-of-type(2) {
+    display: block;
+    width: 85%;
+    max-width: 950px;
+    height: 420px;
+    object-fit: cover;
+    margin: 0 auto 55px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* FOOTER */
+footer {
+    background-color: #1f5f3f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
     margin-top: 30px;
 }
 
+footer p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
 footer a {
-    color: #edf41d;
-    text-decoration:none;
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 footer a:hover {
+    color: white;
     text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    body > img:first-of-type {
+        width: 120px;
+    }
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header h3 {
+        font-size: 18px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 25px 10px;
+    }
+
+    button {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+    body > img:nth-of-type(2) {
+        width: 92%;
+        height: 250px;
+    }
 }
